@@ -1,0 +1,17 @@
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+.grid-item {
+  padding: 0.5rem;
+}
+
+.grid-item .name  {
+  font-size: large;
+  font-weight: 600;
+}
+
+.grid-item .image  {
+  width: 150px;
+}
